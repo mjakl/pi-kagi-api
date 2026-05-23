@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - Initial release.
+- npm package metadata and installation docs for `pi install npm:@mjakl/pi-kagi-api`.
 - `kagi_search` tool using the official Kagi Search API.
 - `kagi_extract` tool using the official Kagi Extract API for markdown page extraction.
 - API key configuration via `KAGI_API_KEY`.

@@ -19,13 +19,15 @@ Kagi API usage may incur charges according to Kagi's API pricing. `kagi_extract`
 
 ## Install
 
-### Option 1: Install from npm
+### Option 1: Install from npm (recommended)
 
-Once published:
+Once the package is published to npm, install it through Pi's npm package specifier:
 
 ```bash
 pi install npm:@mjakl/pi-kagi-api
 ```
+
+If it is not published yet, use Option 2 or 3 below.
 
 ### Option 2: Install via git
 
@@ -33,7 +35,7 @@ pi install npm:@mjakl/pi-kagi-api
 pi install git:github.com/mjakl/pi-kagi-api
 ```
 
-### Option 3: Manual installation
+### Option 3: Manual Installation
 
 Clone this repository to your Pi extensions directory:
 
@@ -171,6 +173,13 @@ Check what would be published:
 
 ```bash
 npm pack --dry-run
+npm publish --dry-run
+```
+
+Release to npm:
+
+```bash
+npm publish --access public
 ```
 
 Manual Pi check:

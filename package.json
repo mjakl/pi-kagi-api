@@ -12,7 +12,8 @@
   ],
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "pack:dry-run": "npm pack --dry-run"
+    "pack:dry-run": "npm pack --dry-run",
+    "publish:dry-run": "npm publish --dry-run"
   },
   "pi": {
     "extensions": [
