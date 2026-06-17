@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Restructure the README into a user guide and technical reference.
+
 ## [0.1.0] - 2026-05-23
 
 ### Added
